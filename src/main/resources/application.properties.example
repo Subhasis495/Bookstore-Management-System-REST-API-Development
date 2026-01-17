@@ -1,0 +1,23 @@
+spring.application.name=bookstore-api
+
+# Server Configuration
+server.port=8080
+
+# Database Configuration
+# Update these values with your database credentials
+spring.datasource.url=jdbc:mysql://localhost:3306/bookstore_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# JPA/Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+spring.jpa.properties.hibernate.format_sql=true
+
+# JWT Configuration
+# IMPORTANT: Generate a secure secret key (at least 256 bits / 32 characters)
+# You can generate one using: openssl rand -base64 32
+jwt.secret=your-secret-key-must-be-at-least-256-bits-long-replace-with-secure-key
+jwt.expiration=86400000
