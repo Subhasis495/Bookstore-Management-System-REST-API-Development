@@ -49,7 +49,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/bookstore-api.git
+git clone https://github.com/Subhasis495/Bookstore-Management-System-REST-API-Development
 cd bookstore-api
 ```
 
@@ -239,81 +239,6 @@ bookstore-api/
 - Passwords are encrypted using BCrypt
 - Role-based access control (RBAC)
 - CORS can be configured in `SecurityConfig.java`
-
-## 🌐 Deployment
-
-### Free Hosting Options
-
-#### 1. **Railway** (Recommended)
-- **Database**: Railway provides MySQL addon
-- **Deployment**: Connect your GitHub repo
-- **URL**: https://railway.app
-
-#### 2. **Render**
-- **Database**: Render PostgreSQL (or external MySQL)
-- **Deployment**: Connect GitHub, auto-deploy
-- **URL**: https://render.com
-
-#### 3. **Heroku** (Free tier discontinued, but still popular)
-- **Database**: Heroku Postgres or ClearDB MySQL
-- **Deployment**: Git push to Heroku
-- **URL**: https://heroku.com
-
-#### 4. **Fly.io**
-- **Database**: External MySQL or PostgreSQL
-- **Deployment**: CLI-based deployment
-- **URL**: https://fly.io
-
-#### 5. **Oracle Cloud (Always Free)**
-- **Database**: MySQL on Oracle Cloud
-- **Deployment**: VM-based deployment
-- **URL**: https://cloud.oracle.com
-
-### Deployment Steps (Railway Example)
-
-1. **Create account** on Railway
-2. **Create new project** → Deploy from GitHub
-3. **Add MySQL service** → Get connection string
-4. **Set environment variables**:
-   - `SPRING_DATASOURCE_URL`
-   - `SPRING_DATASOURCE_USERNAME`
-   - `SPRING_DATASOURCE_PASSWORD`
-   - `JWT_SECRET`
-   - `JWT_EXPIRATION`
-5. **Deploy** → Railway will build and run your app
-
-### Environment Variables for Production
-
-```bash
-SPRING_DATASOURCE_URL=jdbc:mysql://host:port/database
-SPRING_DATASOURCE_USERNAME=your_username
-SPRING_DATASOURCE_PASSWORD=your_password
-JWT_SECRET=your-secret-key-256-bits-minimum
-JWT_EXPIRATION=86400000
-SERVER_PORT=8080
-```
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👤 Author
-
-Your Name - [@yourusername](https://github.com/yourusername)
-
-## 🙏 Acknowledgments
-
-- Spring Boot team
-- Spring Security team
-- All contributors
 
 ---
 
