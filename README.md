@@ -23,7 +23,7 @@ A RESTful API for managing a bookstore with user authentication, book inventory,
   - Payment status tracking
 
 - **API Documentation**
-  - Swagger/OpenAPI documentation
+  - Swagger documentation
   - Interactive API testing interface
 
 ## 🛠️ Tech Stack
@@ -33,7 +33,7 @@ A RESTful API for managing a bookstore with user authentication, book inventory,
 - **Database**: MySQL
 - **Security**: Spring Security + JWT
 - **Build Tool**: Maven
-- **Documentation**: Swagger/OpenAPI 3
+- **Documentation**: Swagger
 
 ## 📋 Prerequisites
 
@@ -41,8 +41,9 @@ Before you begin, ensure you have the following installed:
 
 - Java 17 or higher
 - Maven 3.6+
-- MySQL 8.0+ (or use a cloud database)
+- MySQL 8.0+ 
 - Git
+- Github
 
 ## 🔧 Installation & Setup
 
